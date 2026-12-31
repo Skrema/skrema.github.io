@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+<defs>
+<linearGradient id="skremaGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#FFF2B2"/>
+<stop offset="45%" stop-color="#F59E0B"/>
+<stop offset="100%" stop-color="#B45309"/>
+</linearGradient>
+<linearGradient id="skremaOrbitGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+<stop offset="0%" stop-color="#D97706"/>
+<stop offset="100%" stop-color="#FDE68A"/>
+</linearGradient>
+</defs>
+<path d="M19 6H13C9.68 6 7 8.68 7 12c0 3.31 2.69 6 6 6h6c3.31 0 6 2.69 6 6 0 3.32-2.68 6-6 6h-6" stroke="url(#skremaGoldGrad)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<ellipse cx="16" cy="16" rx="14" ry="5.2" stroke="url(#skremaOrbitGrad)" stroke-width="1.4" transform="rotate(-24 16 16)" stroke-dasharray="22 3 5 3" fill="none"/>
+<circle cx="25" cy="11" r="2.2" fill="#FFF2B2"/>
+<circle cx="7" cy="21" r="1.6" fill="#F59E0B"/>
+</svg>
