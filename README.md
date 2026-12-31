@@ -15,6 +15,7 @@ Portfólio de soluções da Skrema (Murillo Philip Alves) para empresas parceira
 ## Assets locais (`assets/`)
 
 - `assets/skrema-logo.svg`: logo oficial do CRM Skrema (copiada de `Documents\COCKPIT\skrema-symbol.svg`, idêntica a `skrema-consultoria\crm\favicon.svg` e `skrema-consultoria-theme\favicon.svg`). Usada no cabeçalho, hero, rodapé e favicon.
+- `assets/murillo.jpg`: foto profissional de Murillo Philip Alves (otimizada a partir de `image-40cddc40.png`, enviada no repositório em `9e6e446`, de 960×960 / 1,02 MB para 560×560 / 58 KB).
 - `assets/logo-uninter-alto-taquari.png`: logo oficial do Polo UNINTER Alto Taquari (copiada de `Documents\COCKPIT\uninter-alto-taquari\public\apple-touch-icon.png`).
 - `assets/logo-cassios-hotel.png`: logo oficial do Hotel Itaberaí / Cassio's Hotel (copiada de `Documents\cassio hotel\assets\img\logo-cassios-hotel-header.png`).
 
