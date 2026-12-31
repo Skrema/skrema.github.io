@@ -6,6 +6,8 @@ Portfólio de soluções da Skrema (Murillo Philip Alves) para empresas parceira
 - **Repositório:** https://github.com/Skrema/skrema.github.io
 - **Branch de publicação:** `main`
 - **Pasta local:** `Documents\skrema.github.io`
+- **LinkedIn:** https://www.linkedin.com/in/murillophilip/
+- **Currículo Lattes:** https://busca-cv-lattes.cnpq.br/curriculo/7590718126962146
 
 ## Empresas parceiras
 
